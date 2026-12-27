@@ -416,4 +416,21 @@ margin-left: 32px;
 .comments .comments-content .comment-block { margin-left: 0; }
 .BlogArchive ul { list-style: none; padding: 0; }
 .BlogArchive li { padding: .2em 0; }
+/* Tom, 2026-12-27: tags and archive easy to read for older followers; the archive runs down one column, then the next */
+.BlogArchive .widget-content { columns: 2; column-gap: 24px; column-rule: 1px solid #cccccc; font-size: 15px; }
+.BlogArchive h3 { break-after: avoid; }
+.BlogArchive h3:first-child { margin-top: 0; }
+.BlogArchive ul { margin: 0; }
+.BlogArchive li { break-inside: avoid; }
+.cloud-label-widget-content { text-align: left; }
+.sidebar .widget > h2 { font-size: 15px; }
+.cloud-label-widget-content .label-size { line-height: 1.45; opacity: 1; margin-right: 5px; }
+.cloud-label-widget-content .label-size-1 { font-size: 16px; }
+.cloud-label-widget-content .label-size-2 { font-size: 17.5px; }
+.cloud-label-widget-content .label-size-3 { font-size: 19px; }
+.cloud-label-widget-content .label-size-4 { font-size: 22px; }
+.cloud-label-widget-content .label-size-5 { font-size: 28px; }
+.cloud-label-widget-content a:link { color: #1a6a94; }
+.cloud-label-widget-content a:visited { color: #666666; }
+.cloud-label-widget-content a:hover { color: #33aaff; }
 .listing-note { margin: 0 0 25px; padding: 8px 10px; background: #eeeeee; }
